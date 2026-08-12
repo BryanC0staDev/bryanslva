@@ -43,8 +43,8 @@ Busco resolver problemas reais com código e evoluir constantemente minhas habil
 <h2>📚 Atualmente estudando</h2>
 
 <ul>
-  <li>Banco de dados (SQLite / MySQL)</li>
-  <li>Fundamentos de Machine Learning</li>
+  <li>TypeScript / React</li>
+  <li>Java& Banco de Dados</li>
 </ul>
 
 <hr>
